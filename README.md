@@ -1,13 +1,15 @@
 # DAG Doctor integration
 
 <!-- contentsweep-proven-capability:begin -->
-**Fully capable of supported exported Airflow 3.2/3.3 DAG and incident diagnosis through hosted MCP or free local tools.**
+> Explain why this Airflow task is stuck using my exported DAG and incident context.
 
-Proven exported Airflow incident diagnosis with evidence-linked findings. Repeatable hosted and free local demos show executor mismatch and context stops.
+Diagnose a failed or stuck Airflow 3.2/3.3 task from exported DAG source and incident context. Return evidence-linked findings or the missing context.
 
-The repeatable executor-mismatch case produces DD-RUNTIME-006 with supporting evidence. Removing required run context produces needs_context without a hosted report debit. Both hosted and local execution passed.
+Exported Airflow 3.2/3.3 DAG source and incident context. No live production access, imported customer code or automatic fixes. Five trials per verified organization; $20/20 hosted reports. Free local tools. Missing context, unsupported input and platform failures consume no credit.
 
-[Inspect the result and repeat the demo](https://mcp.contentsweep.ai/dag-doctor/demos/exported-incident) · [Runnable package](demo/README.md) · [Capability and verification details](CAPABILITIES.md)
+The executor-mismatch demo returns DD-RUNTIME-006 with evidence. Removing the run ID produces needs_context without a hosted report debit.
+
+[Agent setup](https://mcp.contentsweep.ai/dag-doctor/docs) · [Runnable workflow](https://mcp.contentsweep.ai/dag-doctor/demos/exported-incident) · [Recorded output](https://mcp.contentsweep.ai/dag-doctor/demos/exported-incident/expected.json)
 <!-- contentsweep-proven-capability:end -->
 
 

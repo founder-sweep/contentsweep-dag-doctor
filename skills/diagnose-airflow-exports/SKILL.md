@@ -1,6 +1,6 @@
 ---
 name: diagnose-airflow-exports
-description: Review Airflow 3.2/3.3 DAG source and diagnose exported task incidents with DAG Doctor. Use for exported logs, pool waits, upstream failures or executor mismatch; live Airflow access and automatic fixes are outside this workflow.
+description: "Diagnose a failed or stuck Airflow 3.2/3.3 task from exported DAG source and incident context. Return evidence-linked findings or the missing context."
 ---
 
 # Diagnose exported Airflow evidence
