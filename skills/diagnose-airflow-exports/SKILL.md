@@ -1,6 +1,6 @@
 ---
 name: diagnose-airflow-exports
-description: "Diagnose a failed or stuck Airflow 3.2/3.3 task from exported DAG source and incident context. Return evidence-linked findings or the missing context."
+description: "Hand the next on-call engineer an evidence-linked diagnosis from an Airflow export. Diagnose a failed or stuck Airflow 3.2/3.3 task from exported DAG source and incident context. Return evidence-linked findings or the missing context."
 ---
 
 # Diagnose exported Airflow evidence
@@ -21,3 +21,13 @@ The context needs schema version `1.0`, Airflow version, DAG/run/task IDs, state
 Read [the hosted workflow](references/hosted-workflow.md) before using the hosted MCP/API. It covers upload permission, the quote and credit boundary, retry identity, delivery and retention.
 
 Deliver the verdict, evidence-linked cause or missing fields, coverage gaps, and a reviewable next step. A signature is evidence for investigation, not proof of root cause. An upstream-failure state does not prove a branch rule caused it. Confidence is a heuristic, not measured accuracy. Unsupported versions, unfamiliar failures and incomplete context must remain unresolved. Do not apply a suggested patch or connect to production without the user's separate instruction; syntax-checked suggestions have no runtime verification.
+
+<!-- contentsweep-workflow-handoff:begin -->
+
+## Workflow handoff
+
+An evidence-linked incident diagnosis with the next verification step, plus a missing-context decision for the incomplete export.
+
+[Example inputs, setup and recorded output](https://mcp.contentsweep.ai/dag-doctor/docs#workflow-handoff).
+
+<!-- contentsweep-workflow-handoff:end -->

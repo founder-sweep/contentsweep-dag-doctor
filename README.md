@@ -1,15 +1,15 @@
 # DAG Doctor integration
 
 <!-- contentsweep-proven-capability:begin -->
-> Explain why this Airflow task is stuck using my exported DAG and incident context.
+> Hand the next on-call engineer an evidence-linked diagnosis from an Airflow export.
 
-Diagnose a failed or stuck Airflow 3.2/3.3 task from exported DAG source and incident context. Return evidence-linked findings or the missing context.
+An evidence-linked incident diagnosis with the next verification step, plus a missing-context decision for the incomplete export.
 
 Exported Airflow 3.2/3.3 DAG source and incident context. No live production access, imported customer code or automatic fixes. Five trials per verified organization; $20/20 hosted reports. Free local tools. Missing context, unsupported input and platform failures consume no credit.
 
 The executor-mismatch demo returns DD-RUNTIME-006 with evidence. Removing the run ID produces needs_context without a hosted report debit.
 
-[Agent setup](https://mcp.contentsweep.ai/dag-doctor/docs) · [Runnable workflow](https://mcp.contentsweep.ai/dag-doctor/demos/exported-incident) · [Recorded output](https://mcp.contentsweep.ai/dag-doctor/demos/exported-incident/expected.json)
+[Set up the handoff](https://mcp.contentsweep.ai/dag-doctor/docs#workflow-handoff) · [Runnable workflow](https://mcp.contentsweep.ai/dag-doctor/demos/exported-incident) · [Recorded output](https://mcp.contentsweep.ai/dag-doctor/demos/exported-incident/expected.json)
 <!-- contentsweep-proven-capability:end -->
 
 
