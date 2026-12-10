@@ -31,6 +31,20 @@ python3.12 -m venv .venv-dag-doctor
 
 The example paths above refer to the prepared distribution bundle. Local MCP command: `.venv-dag-doctor/bin/dagdoctor-mcp`; tool: `diagnose_airflow_dag`. This local-only wheel has no hosted billing code. Local findings may produce exit 2, missing context exit 3, invalid input exit 5.
 
+## Reproduce a branch and join incident
+
+After the local PyPI install, run this from the public example repository:
+
+```sh
+case_dir=demo/fixtures/branch-join
+.venv-dag-doctor/bin/dagdoctor diagnose "$case_dir/source" \
+  --runtime-context "$case_dir/incident.json" --airflow-version 3.3.1 --format json > branch-join-report.json
+```
+
+Exit 2 accompanies the `needs_review` report. The report identifies the branch/join conflict as `DD-RUNTIME-001` and links the finding to the DAG source and exported run. Repeat with `demo/fixtures/branch-join-missing-context` to get exit 3 and the missing `runtime_context.run_id`. Ask for the original run ID and the matching upstream task attempts before drawing a conclusion about the exact failed attempt. [Airflow task-instance and attempt-log reference](https://airflow.apache.org/docs/apache-airflow/3.3.1/stable-rest-api-ref.html)
+
+<!-- contentsweep-product-demo:begin -->
+
 ## Examples and distribution
 
 The checked-in `examples/` contain owned synthetic inputs and qualified reference reports. Install the maintained skill using the public-source instructions below. The engine and MCP connection are separate setup steps. `server.json` describes the hosted MCP interface; catalog acceptance and client qualification are tracked separately. Internal qualification does not establish customer adoption.

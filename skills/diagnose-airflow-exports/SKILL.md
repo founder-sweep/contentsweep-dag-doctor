@@ -30,4 +30,6 @@ An evidence-linked incident diagnosis with the next verification step, plus a mi
 
 [Example inputs, setup and recorded output](https://mcp.contentsweep.ai/dag-doctor/docs#workflow-handoff).
 
+[Reproduce a branch and join incident](https://github.com/founder-sweep/contentsweep-dag-doctor#reproduce-a-branch-and-join-incident) · [Install the local package from PyPI](https://pypi.org/project/contentsweep-dag-doctor/)
+
 <!-- contentsweep-workflow-handoff:end -->
