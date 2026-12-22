@@ -4,7 +4,7 @@
   "description": "Proven exported Airflow incident diagnosis with evidence-linked findings. Repeatable hosted and free local demos show executor mismatch and context stops.",
   "author": {
     "name": "Content Sweep LLC",
-    "email": "founder@contentsweep.ai"
+    "email": "founder@sameagolstudios.com"
   },
   "homepage": "https://mcp.contentsweep.ai/dag-doctor",
   "repository": "https://github.com/founder-sweep/contentsweep-dag-doctor"
