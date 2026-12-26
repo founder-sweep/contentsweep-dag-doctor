@@ -12,7 +12,7 @@ Read `manifest.json`, `expected.json`, and the fixtures before running. The walk
 
 Read the existing `diagnose-airflow-exports` skill and its companion setup/tool references. Then follow `AGENT_PROMPT.md`. Create a dedicated Python 3.12+ environment and install `mcp>=2.3,<3`. Configure CONTENTSWEEP_DAG_DOCTOR_API_KEY privately in your environment; never paste its value into prompts, command arguments, URLs or source control.
 
-These commands are qualified on macOS and Linux. Follow [client setup](https://github.com/founder-sweep/contentsweep-dag-doctor/blob/main/CLIENTS.md) for runtime installation. Use that environment’s Python to run the demo.
+These commands are qualified on macOS and Linux. Follow [client setup](https://github.com/SameagolStudios/contentsweep-dag-doctor/blob/main/CLIENTS.md) for runtime installation. Use that environment’s Python to run the demo.
 
 For deterministic verification from this repository root:
 
@@ -61,4 +61,4 @@ It uploads only the bundled synthetic files and prints owned upload IDs. It perf
 <!-- demo-specific-walkthrough -->
 ## Follow the exported evidence
 
-`DD-RUNTIME-006` links the selected KubernetesExecutor to a topology containing only LocalExecutor. Removing run_id produces `needs_context`; no report credit is consumed. The [recorded free local result](https://mcp.contentsweep.ai/dag-doctor/demos/exported-incident/local-result.json) exposes the same engine evidence, while hosted reports add support/accounting metadata. Also inspect the existing [pool-wait example](https://github.com/founder-sweep/contentsweep-dag-doctor/tree/main/demo/fixtures/pool-wait) and [branch-join example](https://github.com/founder-sweep/contentsweep-dag-doctor/tree/main/demo/fixtures/branch-join). Neither requires an Airflow connection.
+`DD-RUNTIME-006` links the selected KubernetesExecutor to a topology containing only LocalExecutor. Removing run_id produces `needs_context`; no report credit is consumed. The [recorded free local result](https://mcp.contentsweep.ai/dag-doctor/demos/exported-incident/local-result.json) exposes the same engine evidence, while hosted reports add support/accounting metadata. Also inspect the existing [pool-wait example](https://github.com/SameagolStudios/contentsweep-dag-doctor/tree/main/demo/fixtures/pool-wait) and [branch-join example](https://github.com/SameagolStudios/contentsweep-dag-doctor/tree/main/demo/fixtures/branch-join). Neither requires an Airflow connection.

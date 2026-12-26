@@ -24,7 +24,7 @@
     "local_only": true
   },
   "skill": "diagnose-airflow-exports",
-  "repository": "https://github.com/founder-sweep/contentsweep-dag-doctor",
+  "repository": "https://github.com/SameagolStudios/contentsweep-dag-doctor",
   "pricing": "Five trials per verified organization; $20/20 hosted reports. Free local tools. Missing context, unsupported input and platform failures consume no credit.",
   "scope": "Exported Airflow 3.2/3.3 DAG source and incident context. No live production access, imported customer code or automatic fixes.",
   "cases": [
