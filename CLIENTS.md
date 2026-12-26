@@ -22,7 +22,7 @@ Create or reuse a verified organization at https://mcp.contentsweep.ai/dag-docto
 Install the extension from this repository:
 
 ```sh
-gemini extensions install https://github.com/founder-sweep/contentsweep-dag-doctor --ref main
+gemini extensions install https://github.com/SameagolStudios/contentsweep-dag-doctor --ref main
 ```
 
 The explicit branch selects the integration source rather than an older Python runtime release archive. Provide the requested setting in the native installation prompt. API keys are sensitive settings. The extension supplies the existing skill and default MCP connection; it does not approve tool calls or spending. For a project-managed connection, merge the Gemini example from `client-configs/gemini.json` into the intended profile.

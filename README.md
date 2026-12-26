@@ -55,13 +55,13 @@ The checked-in `examples/` contain owned synthetic inputs and qualified referenc
 Install this skill in the intended project, then choose the coding agents you use:
 
 ```sh
-npx skills add founder-sweep/contentsweep-dag-doctor --skill diagnose-airflow-exports
+npx skills add SameagolStudios/contentsweep-dag-doctor --skill diagnose-airflow-exports
 ```
 
 For Claude Code, add the ContentSweep marketplace and install this product:
 
 ```sh
-claude plugin marketplace add founder-sweep/contentsweep-supplier-feed-examples
+claude plugin marketplace add SameagolStudios/contentsweep-supplier-feed-examples
 claude plugin install contentsweep-dag-doctor@contentsweep
 ```
 
